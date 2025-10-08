@@ -1,0 +1,22 @@
+﻿<Window x:Class="WpfTaskManager.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Менеджер задач" Height="450" Width="600">
+    <DockPanel>
+        <!-- Панель кнопок -->
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Top" Height="40" Background="LightGray" Margin="5">
+            <TextBox Name="txtTask" Width="350" Height="25" Margin="5"/>
+            <Button Name="btnAdd" Content="Добавить" Width="80" Height="25" Margin="5"/>
+            <Button Name="btnDelete" Content="Удалить" Width="80" Height="25" Margin="5"/>
+        </StackPanel>
+
+        <!-- Список задач -->
+        <ListBox Name="lbTasks" Margin="5" SelectionMode="Extended">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <CheckBox Content="{Binding Text}" IsChecked="{Binding IsCompleted, Mode=TwoWay}"/>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </DockPanel>
+</Window>

@@ -1,0 +1,18 @@
+﻿<Window x:Class="WpfImageViewer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Просмотр изображений" Height="600" Width="800">
+    <DockPanel>
+        <!-- Панель инструментов -->
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Top" Height="50" Background="LightGray" Margin="5">
+            <Button Name="btnOpen" Content="Открыть изображение" Width="150" Height="30" Margin="5"/>
+            <TextBlock Text="Масштаб:" VerticalAlignment="Center" Margin="10,0,5,0"/>
+            <Slider Name="sliderZoom" Minimum="10" Maximum="200" Value="100" Width="200" Margin="5"/>
+        </StackPanel>
+
+        <!-- Изображение -->
+        <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+            <Image Name="imgViewer" Stretch="Uniform"/>
+        </ScrollViewer>
+    </DockPanel>
+</Window>

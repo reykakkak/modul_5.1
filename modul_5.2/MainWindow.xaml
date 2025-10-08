@@ -1,0 +1,17 @@
+﻿<Window x:Class="WpfTextEditor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Простой текстовый редактор" Height="500" Width="800">
+    <DockPanel>
+        <!-- Панель кнопок -->
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Top" Height="40" Background="LightGray">
+            <Button Name="btnOpen" Width="80" Margin="5">Открыть</Button>
+            <Button Name="btnSave" Width="80" Margin="5">Сохранить</Button>
+        </StackPanel>
+
+        <!-- Текстовое поле -->
+        <TextBox Name="txtEditor" AcceptsReturn="True" AcceptsTab="True" 
+                 VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto"
+                 FontSize="14" TextWrapping="Wrap"/>
+    </DockPanel>
+</Window>
